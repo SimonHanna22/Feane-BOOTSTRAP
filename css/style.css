@@ -1,0 +1,200 @@
+/* 1. Transparent State (Keep this) */
+.transparent-fixed-navbar {
+    background-color: transparent !important; 
+    transition: background-color 0.3s ease; /* Smooth color transition */
+}
+
+.transparent-fixed-navbar .nav-link,
+.transparent-fixed-navbar .navbar-brand {
+    color: #fff !important; 
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+    transition: color 0.3s ease; /* Smooth text color transition */
+}
+
+/* 2. Solid State (New CSS) */
+.scrolled-navbar {
+    /* Example: Change to a solid white background with a subtle shadow */
+    /* background-color: rgba(255, 255, 255, 0.95) !important; */
+    background-color: #222831 !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.scrolled-navbar .nav-link,
+.scrolled-navbar .navbar-brand {
+    /* Change text color for better contrast on the white background */
+    color: #ffffff !important; /* Dark text */
+    text-shadow: none; 
+}
+
+/* Also update the Login button appearance for the solid state */
+.scrolled-navbar .btn-outline-warning {
+    color: #ffbe33 !important; /* Yellow text */
+    border-color: #ffbe33 !important; /* Yellow border */
+}
+
+.icons-fixed{
+    z-index: 10000;
+    width: 40px;
+    overflow: hidden;
+    margin-top: -9%;
+    padding: 0%;
+}
+.icons-fixed-ones{
+    color: #ffbe33;
+    font-size: 23px;
+}
+.icons-fixed-ones:hover{
+    color: #ffbe33;
+    opacity: 0.5;
+}
+.text-warning{
+    color: #ffbe33 !important;
+}
+/* --------------------------------1st section ------------------------------ */
+.second-section{
+    height: 90vh;
+    background-color: #ffffff;
+}
+.img-scroll{
+    height: 50vh;
+    background-image: url(../images/Gemini_Generated_Image_mbnp2umbnp2umbnp.png);
+    background-attachment: fixed;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* ------------------------------------------------------------------ */
+.cardy{
+    position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  word-wrap: break-word;
+  background-color: #fff;
+  background-clip: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 0.25rem;
+}
+
+.cardy::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgba(212, 212, 212, 0.1);
+}
+.cardy:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+    /* border-radius: 1%; */
+}
+
+
+.cardy::before{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    bottom: 0;
+    right: 0;
+    background-color:  rgba(212, 212, 212, 0.1);
+}
+.cardy:hover::before{
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+    /* border-radius: 1%; */
+}
+
+
+.display-card{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.anim-scale{
+    transition: transform 0.3s ease;
+}
+.anim-scale:hover{
+    transform: scale(0.9);
+}
+
+.food-img{
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    background-position: center;
+    background-size: cover;
+    transition: transform 1s ease-in-out;
+}
+.food-img1{
+    background-image: url(../images/Mexican\ White\ Trash\ Casserole\ -\ Easy\ Cheesy\ Dinner\ Idea.jpg);
+}
+
+.food-img2{
+    background-image: url(../images/Savory\ Grilled\ Chicken\ Caesar\ Salad\ with\ Parmesan.jpg);
+}
+.food-img3{
+    background-image: url(../images/Healthy\ snacks\ ideas\ 😋😋.jpg);
+}
+.food-img4{
+    background-image: url(../images/Herb\ Chicken\ with\ Creamy\ Mash.jpg);
+}
+
+.sliderr {
+    overflow: hidden;
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 15% 100%);
+    transition: transform 0.4s ease-in-out;
+}
+.sliderr2{
+overflow: hidden;
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+    transition: transform 0.4s ease-in-out;
+}
+.pizza-anim2{
+    transition: transform 0.3s ease-in-out;
+
+}
+.pizza-anim:hover .food-img{
+    transform: scale(1.2);
+}
+.pizza-anim2:hover{
+    transform: scale(1.1);
+
+}
+
+.modal-backdrop {
+    display: none !important;
+}
+
+.hov-navv:hover{
+    color: #ffbe33 !important;
+}
+
+.nav-item.dropdown .nav-link.show {
+    color: #ffbe33 !important;
+}
+
+.modal-body .form-control:focus {
+    border-color: #6c757d;      
+    box-shadow: none;             
+    outline: 0;                   
+}
+.modal-body .form-control:focus {
+    border-color: #adb5bd;
+    box-shadow: 0 0 0 0.2rem rgba(108, 117, 125, 0.25); 
+}
+.form-control:focus {
+    border-color: #adb5bd !important;
+    box-shadow: 0 0 0 0.25rem rgba(129, 129, 129, 0.25) !important; 
+    outline: 0 !important;
+}
+
